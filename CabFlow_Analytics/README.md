@@ -26,9 +26,6 @@ A 5-page Power BI dashboard analysing **103,024 ride bookings**: performance, ve
 4. **Cancellation** — rate plus customer vs driver reasons
 5. **Ratings** — driver and customer ratings by vehicle type
 
-![Overall](Images/templates/overall.PNG)
-![Cancellations](Images/templates/cancellations.PNG)
-
 ## Process
 1. **Prepare (Excel/CSV):** structure fields, verify date range 01–31 July 2024, check formats.
 2. **Model (Power BI + DAX):** measures for booking value, success rate, cancellation rate, average distance; calculated fields to split customer- vs driver-initiated reasons.
