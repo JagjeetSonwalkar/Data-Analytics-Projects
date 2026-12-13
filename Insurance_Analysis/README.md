@@ -1,21 +1,21 @@
-# Insurance Analysis Dashboard
+# 🛡️ Insurance Analysis Dashboard
 
-## Project Overview
+Power BI dashboard analysing policies, customer demographics, premiums, coverage and claims.
 
-The Insurance Analysis Dashboard is an interactive data analytics project developed using Microsoft Power BI. It focuses on analyzing insurance policy information, customer demographics, premium amounts, coverage amounts, and insurance claims.
+## Pages
+1. **Dashboard** — total premium, coverage and claim amounts; claim status, gender split, policy types, claims by age group, policy status
+2. **Drill** — record-level view: customer ID, policy and claim numbers, age group, policy dates, type, gender, claim status, amount
 
-The dashboard converts insurance data into meaningful visual insights, allowing users to explore policy performance, compare premium and coverage amounts, understand claim distributions, and monitor claim statuses.
+## Files
+```
+Insurance_Analysis/
+├── Data/InsuranceData.csv
+└── PowerBI/Insurance_Project.pbix
+```
 
-## Dashboard Pages
+## Skills Shown
+Data modelling · Power Query · DAX · drill-down design · comparative KPIs (premium vs coverage vs claims)
 
-1. **Dashboard** – Provides an overview of insurance performance through key metrics such as total premium amount, total coverage amount, and total claim amount. It also includes analysis of claim status, gender distribution, policy types, claim amounts by age group, and policy status.
-2. **Drill** – Provides detailed insurance and customer information, including customer IDs, policy numbers, claim numbers, age groups, policy dates, policy types, gender, claim status, and claim amounts.
-
-## Tools & Technologies
-
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Microsoft Excel / CSV
-- Data Modeling
-- Data Visualization
+## Tools
+Power BI · Power Query · DAX · Excel/CSV
+<!-- TODO: add screenshots and key insights with numbers -->
