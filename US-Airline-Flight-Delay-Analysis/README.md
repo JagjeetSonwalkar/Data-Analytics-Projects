@@ -1,131 +1,45 @@
-# US Airline Flight Delay Analysis (2015)
+# ✈️ US Airline Flight Delay Analysis (2015)
 
-## 📌 Project Overview
+End-to-end analytics on **5.8M+ US domestic flights**: MySQL for storage and analysis, Power BI + DAX for the dashboard.
 
-Analyzed 5.8M+ U.S. domestic flight records from 2015 to identify
-delay patterns, root causes, and airline/airport performance trends.
+![Dashboard](Dashboard/Dashboard%20SS.png)
 
-Built an end-to-end data analytics pipeline using MySQL and Power BI.
+## Business Questions
+- Which airlines have the highest delay rates?
+- Which months and days of the week are worst?
+- What causes delays most?
+- How do airlines and airports compare on cancellations?
 
----
+## Key Findings
+| Metric | Value |
+|---|---|
+| Delay rate | 17.59% |
+| Cancellation rate | 1.54% |
+| On-time performance | 80.87% |
+| Worst airline | Spirit Air Lines |
+| Worst / best day | Thursday / Saturday |
+| Worst month (avg delay) | June |
 
-## 🛠️ Tools & Technologies
+## Workflow
+```
+Raw CSV → MySQL → Cleaning → SQL analysis → Pre-aggregation → Power BI → DAX → Dashboard
+```
 
-- MySQL
-- SQL
-- Power BI
-- DAX
-- Power Query
+## What I Did
+- **Data engineering:** designed a normalized MySQL schema (`flights`, `airlines`, `airports`); loaded ~5.8M rows and solved real import issues.
+- **SQL:** JOINs, CTEs, window functions, `RANK()`, conditional aggregation, `CASE WHEN`; delay-rate, cancellation-rate and root-cause queries.
+- **Power BI:** pre-aggregated tables for speed; DAX measures (see `PowerBI/DAX_Measures.txt`); KPIs for total, delayed, cancelled and on-time flights, delay rate by airline/month/weekday and average delay by cause.
 
----
+## Structure
+```
+US-Airline-Flight-Delay-Analysis/
+├── Data Source/      airlines.csv · airports.csv  (flights file is too large for GitHub)
+├── SQL/              Airline Flight SQL File.sql
+├── PowerBI/          .pbix + DAX_Measures.txt
+├── Dashboard/        Dashboard SS.png
+└── documentation/    Airline_Flight_Delay_Case_Study.md
+```
+> The 2015 flights dataset is on Kaggle ("2015 Flight Delays and Cancellations"). <!-- TODO: confirm and add link -->
 
-## 📊 Dashboard
-
-![Dashboard](dashboard/dashboard.png)
-
----
-
-## 🎯 Business Objectives
-
-- Identify airlines with the highest delay rates
-- Analyze monthly delay patterns
-- Identify the worst and best days for delays
-- Analyze major causes of flight delays
-- Compare airline performance
-- Analyze cancellation rates
-- Monitor overall flight performance
-
----
-
-## 🔄 Project Workflow
-
-Raw Data
-   ↓
-MySQL
-   ↓
-Data Cleaning
-   ↓
-SQL Analysis
-   ↓
-Pre-Aggregation
-   ↓
-Power BI
-   ↓
-DAX
-   ↓
-Interactive Dashboard
-
----
-
-## 🗄️ Data Engineering
-
-Designed a normalized MySQL schema consisting of:
-
-- flights
-- airlines
-- airports
-
-Loaded approximately 5.8M flight records and handled
-real-world data import issues.
-
----
-
-## 🔎 SQL Analysis
-
-The analysis includes:
-
-- JOINs
-- CTEs
-- Window Functions
-- RANK()
-- Conditional Aggregation
-- CASE WHEN
-- Delay-rate analysis
-- Cancellation-rate analysis
-- Root-cause analysis
-
----
-
-## 📈 Power BI Dashboard
-
-The dashboard contains:
-
-- Total Flights
-- Total Delayed
-- Total Cancelled
-- On-Time Flights
-- Delay Rate
-- Cancellation Rate
-- Average Delay
-- Delay Rate by Airline
-- Average Delay by Month
-- Delay Rate by Day of Week
-- Average Delay by Cause
-- Flight Status Breakdown
-
----
-
-## 📌 Key Findings
-
-- Overall delay rate: 17.59%
-- Cancellation rate: 1.54%
-- On-time performance: 80.87%
-- Worst-performing airline: Spirit Air Lines
-- Worst day: Thursday
-- Best day: Saturday
-- Worst month by average delay: June
-
----
-
-## 📂 Repository Structure
-
-```text
-us-airline-flight-delay-analysis/
-│
-├── README.md
-├── data/
-├── sql/
-├── powerbi/
-├── dashboard/
-├── documentation/
-└── .gitignore
+## Tools
+MySQL · SQL · Power BI · DAX · Power Query
