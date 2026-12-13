@@ -1,33 +1,47 @@
-# CabFlow Analytics (July 2024)
+# 🚖 CabFlow Analytics — OLA Ride Bookings (July 2024)
 
-A Power BI project analyzing 103,024 cab ride bookings to understand booking performance,
-vehicle-type economics, revenue, cancellations, and service ratings.
+A 5-page Power BI dashboard analysing **103,024 ride bookings**: performance, vehicle economics, revenue, cancellations and ratings.
 
-## Files in this project
-
-| File | Description |
+## Headline Numbers
+| Metric | Value |
 |---|---|
-| `CabFlow_Analytics_Case_Study.md` | Full write-up: process, key findings, resume bullet |
-| Dashboard screenshots / `.pbix` | *(add your exported screenshots and/or .pbix file here)* |
+| Bookings | 103,024 |
+| Booking value | ₹35M |
+| Successful rides | 63,967 (62.09%) |
+| Cancelled by driver | 17.89% |
+| Cancelled by customer | 10.19% |
+| "Driver Not Found" | 9.83% |
+| Overall cancellation rate | 28.08% |
 
-## Tools
+## Insights
+- Driver-side failures (cancellations + no driver found) exceed customer cancellations.
+- Auto rides average ~10 km versus ~25 km for every other vehicle type, a distinct short-trip segment.
+- Cash and UPI dominate payments over cards.
+- Driver and customer ratings are flat at ~4.0 across all 7 vehicle types.
 
-Excel/CSV (data prep) · Power BI Desktop
-
-## Dashboard pages
-
-1. **Overall** — total bookings, total booking value, booking status breakdown, ride volume trend
-2. **Vehicle Type** — booking value, success value, and distance by vehicle category
-3. **Revenue** — revenue by payment method, top 5 customers, daily distance trend
-4. **Cancellation** — cancellation rate and reason breakdown (customer-initiated vs. driver-initiated)
+## Dashboard Pages
+1. **Overall** — KPI cards, booking-status pie, ride-volume trend, date filter
+2. **Vehicle Type** — booking value, success value, distance for 7 categories
+3. **Revenue** — by payment method, top 5 customers, daily distance
+4. **Cancellation** — rate plus customer vs driver reasons
 5. **Ratings** — driver and customer ratings by vehicle type
 
-## Quick summary
+![Overall](Images/templates/overall.PNG)
+![Cancellations](Images/templates/cancellations.PNG)
 
-- 103,024 bookings, ₹35M total booking value, 62.09% success rate
-- 28.08% overall cancellation rate — driver-side issues (cancellations + "Driver Not Found") outweigh customer cancellations
-- Auto rides average 10 km vs. ~25 km for every other vehicle type — a distinct short-trip segment
-- Cash and UPI dominate payments over cards
-- Ratings are consistently ~4.0 across all vehicle types, both driver and customer side
+## Process
+1. **Prepare (Excel/CSV):** structure fields, verify date range 01–31 July 2024, check formats.
+2. **Model (Power BI + DAX):** measures for booking value, success rate, cancellation rate, average distance; calculated fields to split customer- vs driver-initiated reasons.
+3. **Visualise:** five pages with slicers and KPI cards.
 
-See `CabFlow_Analytics_Case_Study.md` for the full breakdown and methodology.
+## Files
+```
+CabFlow_Analytics/
+├── PowerBI/OLA - Dashborads.pbix
+├── Images/templates/            page previews
+├── Images/Dashborad Screenshort/
+└── documentation/OLA_Dashboard_Case_Study.md
+```
+
+## Tools
+Excel/CSV · Power BI Desktop · DAX
