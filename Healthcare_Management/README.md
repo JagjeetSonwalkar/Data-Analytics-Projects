@@ -1,22 +1,22 @@
-# Healthcare Management Dashboard
+# 🏥 Healthcare Management Dashboard
 
-## Project Overview
-
-The Healthcare Management Dashboard is an interactive data analytics project developed using Microsoft Power BI. It provides insights into hospital operations, patient information, department performance, staff details, bed occupancy, treatment costs, and patient satisfaction.
-
-The dashboard transforms hospital data into meaningful visual insights, helping users monitor key performance indicators (KPIs), analyze patient trends, and understand different aspects of healthcare management.
+Interactive Power BI dashboard turning hospital data into KPIs on operations, patients, departments, staff, bed occupancy, treatment cost and satisfaction.
 
 ## Dashboard Pages
+1. **Hospital Summary** — patient and staff counts, treatment cost, ER time, revenue, bed occupancy
+2. **Patients Summary** — demographics, admission/discharge, length of stay, department stats, feedback and ratings
+3. **Patient Details** — patient-level table (name, age, gender, location, status)
 
-1. **Hospital Summary** – Provides an overview of hospital performance, including patient statistics, staff information, treatment costs, emergency room time, revenue, and bed occupancy.
-2. **Patients Summary** – Analyzes patient demographics, admission and discharge information, length of stay, department-wise patient statistics, feedback, and ratings.
-3. **Patients Details** – Provides detailed patient-level information, including patient name, age, gender, location, and status.
+## Files
+```
+Healthcare_Management/
+├── Data/Hospital  Health Care Management Data set.xlsx
+└── PowerBI/Healthcare Power BI.pbix
+```
 
-## Tools & Technologies
+## Skills Shown
+Data modelling · Power Query cleaning · DAX measures · KPI design · slicers and drill-through
 
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Microsoft Excel
-- Data Modeling
-- Data Visualization
+## Tools
+Power BI · Power Query · DAX · Excel
+<!-- TODO: add dashboard screenshots and 2–3 key insights with numbers -->
